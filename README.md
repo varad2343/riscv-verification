@@ -1,5 +1,7 @@
 # RISC-V Pipeline Verification Environment
 
+![riscv-verification technical overview](docs/figure.jpg)
+
 **Job profile: VLSI design verification engineer**
 
 A self-checking environment for a five-stage RV32I processor, built with Verilog and Python on Icarus Verilog.
